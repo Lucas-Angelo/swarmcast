@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T05:58:39.764Z",
+  "generatedAt": "2026-12-05T14:24:58.249Z",
   "repo": "Lucas-Angelo/swarmcast",
   "downloads": {
-    "total": 470,
+    "total": 476,
     "byKind": {
-      "installer": 346,
+      "installer": 352,
       "package": 124
     },
     "byOs": {
       "windows": 99,
-      "macos": 154,
+      "macos": 160,
       "linux": 217
     },
     "about": 470
   },
   "apps": {
-    "week": 2,
-    "checks": 8,
-    "days": 7.6,
+    "week": 3,
+    "checks": 9,
+    "days": 7,
     "partial": false,
     "checksPerApp": 3
   },
