@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T22:43:54.031Z",
+  "generatedAt": "2026-12-16T01:14:59.865Z",
   "repo": "Lucas-Angelo/swarmcast",
   "downloads": {
     "total": 514,
@@ -16,9 +16,9 @@
     "about": 510
   },
   "apps": {
-    "week": 3,
-    "checks": 9,
-    "days": 7.2,
+    "week": 2,
+    "checks": 8,
+    "days": 7.4,
     "partial": false,
     "checksPerApp": 3
   },
